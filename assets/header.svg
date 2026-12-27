@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="264" viewBox="0 0 1200 264" role="img" aria-labelledby="title description">
+  <title id="title">Robotics &amp; AI</title>
+  <desc id="description">MuJoCo, robot control and agent tools. A precision arm holds a cube above a grid of projected motion paths.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".38">
+      <stop stop-color="#071126"/><stop offset=".66" stop-color="#0b203b"/><stop offset="1" stop-color="#07162b"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#137caa" stop-opacity=".38"/><stop offset="1" stop-color="#1665ad" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade">
+      <stop stop-color="#57dae5"/><stop offset="1" stop-color="#57dae5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="metal" x2=".1" y2="1">
+      <stop stop-color="#266284"/><stop offset=".24" stop-color="#194267"/><stop offset="1" stop-color="#102441"/>
+    </linearGradient>
+    <linearGradient id="pivot" x2=".6" y2="1">
+      <stop stop-color="#245576"/><stop offset="1" stop-color="#0c1a35"/>
+    </linearGradient>
+    <linearGradient id="cyan" x2="1" y2=".45">
+      <stop stop-color="#6bf8e3"/><stop offset="1" stop-color="#55c9ff"/>
+    </linearGradient>
+    <pattern id="mesh" patternUnits="userSpaceOnUse" width="32" height="32">
+      <path d="M0 32V0H32" fill="none" stroke="#75cdf7" stroke-opacity=".12"/>
+    </pattern>
+    <linearGradient id="gridOpacity"><stop stop-color="white" stop-opacity="0"/><stop offset=".44" stop-color="white"/></linearGradient>
+    <mask id="gridMask"><rect width="800" height="264" x="400" fill="url(#gridOpacity)"/></mask>
+    <clipPath id="frame"><rect width="1200" height="264" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="264" fill="url(#night)"/>
+    <ellipse cx="885" cy="129" rx="380" ry="244" fill="url(#halo)"/>
+    <rect width="800" height="264" x="400" fill="url(#mesh)" mask="url(#gridMask)"/>
+    <g stroke-linejoin="round" stroke-linecap="round">
+      <!-- Datum marks and the end-effector workspace -->
+      <g fill="none" stroke="#6fbbe7">
+        <g opacity=".34">
+          <path d="M575 36h14m-7-7v14m-7 183h14m-7-7v14m557-197h14m-7-7v14m-7 183h14m-7-7v14"/>
+          <path d="M806 16v232m-171-30h496M888 17v211M625 59h485" stroke-dasharray="3 7" opacity=".65"/>
+          <ellipse cx="808" cy="219" rx="130" ry="23"/>
+          <ellipse cx="808" cy="219" rx="209" ry="36" stroke-dasharray="8 7"/>
+          <path d="M614 200l393 39M633 239l331-40M808 171 676 43M808 171l152-138" stroke-dasharray="4 7"/>
+          <path d="M675 168A134 134 0 0 1 915 91M640 171A168 168 0 0 1 966 113" stroke-width="1.3"/>
+        </g>
+        <g stroke="#559ee4" opacity=".8">
+          <ellipse cx="808" cy="219" rx="80" ry="14"/>
+          <path d="M694 170a114 114 0 0 1 24-69m53-38a114 114 0 0 1 39-6" stroke-dasharray="1 5" stroke-width="3"/>
+          <path d="M941 19A83 83 0 0 1 965 87" stroke-dasharray="2 5" stroke-width="2"/>
+          <path d="M1076 79q18 10 21 29m-36-52q49 12 54 58"/>
+        </g>
+      </g>
+      <!-- A spline and its linked control points -->
+      <g fill="none" stroke="#55eadf">
+        <path d="M597 184C656 184 657 101 717 101S776 144 828 144 994 173 1040 175Q1133 175 1145 111" opacity=".13" stroke-width="8"/>
+        <path d="M597 184C656 184 657 101 717 101S776 144 828 144 994 173 1040 175Q1133 175 1145 111" stroke-width="1.9"/>
+        <path d="M597 184l32-70 88-13 28 65 83-22M629 114l38 75 78-23m-78 23 50-88" opacity=".42" stroke-width="1.2"/>
+        <path d="M1040 175l66-29 39-35-20-41" opacity=".53" stroke-dasharray="3 5"/>
+        <g fill="#143453" stroke-width="1.9">
+          <circle cx="629" cy="114" r="4"/><circle cx="667" cy="189" r="4"/><circle cx="745" cy="166" r="4"/>
+          <circle cx="717" cy="101" r="9"/><circle cx="717" cy="101" r="3" fill="#6fffec"/>
+          <circle cx="1145" cy="111" r="5"/><circle cx="597" cy="184" r="4" fill="#6fffec"/>
+        </g>
+      </g>
+      <!-- Turntable -->
+      <g stroke="#72d3fd" stroke-width="1.7">
+        <path d="M750 218v-7q2-10 58-10t58 10v7q-3 11-58 11t-58-11Z" fill="#102542"/>
+        <ellipse cx="808" cy="211" rx="58" ry="10" fill="url(#metal)"/>
+        <path d="M769 210l5-20h68l5 20q-3 7-39 7t-39-7Z" fill="url(#metal)"/>
+        <path d="M776 197q5 4 32 4t32-4m-67 6q5 5 35 5t35-5" stroke="#4076a6" fill="none"/>
+        <path d="M776 191l4-21a28 28 0 0 1 56 0l4 21q-5 5-32 5t-32-5Z" fill="#122c4a"/>
+        <path d="M779 208l-3-1m9 3 7 1" stroke="#6afae2" stroke-width="2.5"/>
+      </g>
+      <!-- Upper arm, shoulder and forearm -->
+      <g stroke="#87dafa" stroke-width="2">
+        <g transform="translate(808 171) rotate(-54.46)">
+          <path d="M-1-22 18-24l71 4 24-3 27 1v46H-1Z" fill="#0c1e39" stroke="#4d91db"/>
+          <path d="M1-24h27l14 4 62 2 15-5 21 1v39l-25 1-14-3-65 2-15 5H1Z" fill="url(#metal)"/>
+          <path d="M27 10 39-10l61 3-7 13-54 3Z" fill="#0c203c" stroke="#477db0" stroke-width="1.3"/>
+          <path d="M45-4 90-3m-50-12 50 2" stroke="#6bf1f6" stroke-width="1.5"/>
+          <path d="M41 23q6 6 19 6h44q13 0 17 12" stroke="#4ca6dc" fill="none" stroke-width="3.5"/>
+        </g>
+        <g transform="translate(888 59) rotate(17.57)">
+          <path d="M-1-18 30-16 91-14l13-5h24v32l-22 4-19-4H57l-29 6H0Z" fill="url(#metal)"/>
+          <path d="M29-9 89-6 97 6 55 5 31 10Z" fill="#0c2541" stroke="#5b98d2" stroke-width="1.3"/>
+          <path d="M37-3h44" stroke="#60edeb" stroke-width="2"/>
+          <path d="M33-22h44l9 8m16-4v30M108-18v29" fill="none" stroke="#558dc3" stroke-width="1.7"/>
+        </g>
+        <g transform="translate(1008 97) rotate(41)">
+          <path d="M-3-12 18-10 25-13H45V13H26l-7-4L-3 12Z" fill="url(#metal)"/>
+          <path d="M20-9v17m6-18v22" stroke="#4c92cc" stroke-width="1.5"/>
+        </g>
+        <g fill="url(#pivot)">
+          <circle cx="808" cy="171" r="26"/><circle cx="888" cy="59" r="25"/>
+          <circle cx="1008" cy="97" r="17"/><circle cx="1040" cy="125" r="13"/>
+        </g>
+        <g fill="#0a203b" stroke="#5192cc" stroke-width="1.7">
+          <circle cx="808" cy="171" r="18"/><circle cx="888" cy="59" r="17"/>
+          <circle cx="1008" cy="97" r="10"/><circle cx="1040" cy="125" r="6"/>
+        </g>
+        <g stroke="#5bebeb" fill="none">
+          <circle cx="808" cy="171" r="9"/><circle cx="888" cy="59" r="8"/>
+          <path d="M790 171a18 18 0 0 1 18-18m80-77a17 17 0 0 0 17-17"/>
+          <circle cx="1008" cy="97" r="3" fill="#5bebeb"/>
+        </g>
+      </g>
+      <!-- Gripper and target -->
+      <g fill="#0b213c" stroke="#96ddfa" stroke-width="1.9">
+        <path d="M1022 138h36v9h-36z" fill="url(#metal)"/>
+        <path d="M1028 147h-8l-7 11v13l10 5v-7l-4-3v-6Zm24 0h8l7 11v13l-10 5v-7l4-3v-6Z"/>
+      </g>
+      <ellipse cx="1040" cy="218" rx="40" ry="8" fill="none" stroke="#5df8e3" opacity=".45"/>
+      <ellipse cx="1040" cy="218" rx="26" ry="4" fill="#32ebcc" opacity=".2"/>
+      <path d="M1025 184v32m15-22v27m15-37v32" stroke="#68ead9" stroke-dasharray="2 5" opacity=".55"/>
+      <g stroke="#7affe9" stroke-width="1.75">
+        <path d="m1025 167 15-8 15 8v17l-15 8-15-8Z" fill="#148ba8"/>
+        <path d="m1025 167 15-8 15 8-15 8Z" fill="#5de8d6"/>
+        <path d="m1040 175 15-8v17l-15 8Z" fill="#12648a"/>
+      </g>
+    </g>
+    <!-- Masthead -->
+    <path d="m65 68 10-17h7L72 68Zm14 0 10-17h7L86 68Zm14 0 10-17h7l-10 17Z" fill="url(#cyan)"/>
+    <path d="M123 59.5H300" stroke="url(#fade)" stroke-width="1.5"/>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <text x="60" y="148" fill="#f4f9ff" font-size="76" font-weight="700" letter-spacing="-2.9">Robotics <tspan fill="#65e7e1">&amp; AI</tspan></text>
+      <text x="65" y="200" fill="#b9d1e7" font-size="25" letter-spacing=".5">MuJoCo <tspan fill="#52dacf">·</tspan> Robot control <tspan fill="#52dacf">·</tspan> Agent tools</text>
+    </g>
+  </g>
+</svg>

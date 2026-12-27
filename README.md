@@ -6,11 +6,11 @@
 
 ## 正在做的项目
 
-| 项目 | 我在解决的问题 | 可以从这里看起 |
+| 项目名称 | 主要工作 | 示例与记录 |
 | --- | --- | --- |
-| [AI Team](https://github.com/fengrirui0512-cpu/ai-team) | 让一位智能体拆解任务、另一位执行，再让原指挥者独立核对交付。支持 Windows 桌面和本地网页。 | [协作实例](https://github.com/fengrirui0512-cpu/ai-team/blob/main/docs/images/review.png) |
-| [FR5 传送带分拣](https://github.com/fengrirui0512-cpu/conveyor-vision-sorter) | 在原有二维分拣项目上扩展三维仿真，处理动态抓取、传送带换向和异常恢复。 | [16 个仿真场景的验收记录](https://github.com/fengrirui0512-cpu/conveyor-vision-sorter/blob/main/docs/fr5_acceptance.json) |
-| [UR5e 控制实验](https://github.com/fengrirui0512-cpu/mujoco-ur5e) | 从单关节转动 30° 开始，观察目标轨迹、关节跟踪和末端保持阶段的误差。 | [实验笔记](https://github.com/fengrirui0512-cpu/mujoco-ur5e/blob/main/EXPERIMENTS.md) |
+| [AI Team](https://github.com/fengrirui0512-cpu/ai-team) | 让 Codex 或 Antigravity 分配任务，交给其他助手执行，再由指挥方复核。 | [协作实例](https://github.com/fengrirui0512-cpu/ai-team/blob/main/docs/images/review.png) |
+| [FR5 分拣](https://github.com/fengrirui0512-cpu/conveyor-vision-sorter) | 将二维分拣扩展到三维仿真，测试动态抓取、传送带换向和异常恢复。 | [16 组验收记录](https://github.com/fengrirui0512-cpu/conveyor-vision-sorter/blob/main/docs/fr5_acceptance.json) |
+| [UR5e 控制](https://github.com/fengrirui0512-cpu/mujoco-ur5e) | 从单关节转动 30° 开始，分析轨迹跟踪误差和末端保持阶段的偏差。 | [实验笔记](https://github.com/fengrirui0512-cpu/mujoco-ur5e/blob/main/EXPERIMENTS.md) |
 
 ## 一次复核能发现什么
 
